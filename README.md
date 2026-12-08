@@ -1,6 +1,6 @@
 # motive-legal
 
-motive 앱의 개인정보처리방침과 이용약관을 GitHub Pages로 공개하는 저장소입니다.
+쯧쯧 앱의 개인정보처리방침과 이용약관을 GitHub Pages로 공개하는 저장소입니다.
 
 - 개인정보처리방침: privacy-policy.html
 - 이용약관: terms-of-service.html
