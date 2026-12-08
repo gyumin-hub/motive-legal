@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>쯧쯧 계정 및 데이터 삭제 안내</title>
+<meta name="description" content="쯧쯧 앱의 계정과 데이터를 삭제하는 방법, 삭제되는 데이터와 보관되는 데이터를 안내합니다.">
+<style>
+  :root { color-scheme: light dark; --fg: #1a1a1a; --muted: #666; --line: #e3e3e3; --bg: #fff; }
+  @media (prefers-color-scheme: dark) { :root { --fg: #ececec; --muted: #a0a0a0; --line: #333; --bg: #121212; } }
+  body { margin: 0; padding: 20px 16px 60px; max-width: 760px; margin-inline: auto; background: var(--bg); color: var(--fg);
+         font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", Roboto, sans-serif; word-break: keep-all; }
+  h1 { font-size: 1.6rem; margin: 0 0 8px; }
+  h2 { font-size: 1.15rem; margin: 32px 0 10px; padding-top: 12px; border-top: 1px solid var(--line); }
+  p, li { margin: 6px 0; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.92rem; margin: 10px 0; display: block; overflow-x: auto; }
+  th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: rgba(127,127,127,0.08); }
+  .notice { color: var(--muted); font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<h1>쯧쯧 계정 및 데이터 삭제 안내</h1>
+<p class="notice">앱 이름: 쯧쯧 · 개발자: Serious Mischief(운영자 박규민)</p>
+<p>쯧쯧 계정과 그 계정에 연결된 데이터는 아래 두 가지 방법 중 하나로 삭제할 수 있습니다. 비용은 없습니다.</p>
+
+<h2>방법 1. 앱에서 바로 삭제</h2>
+<ol>
+<li>쯧쯧 앱을 열고 아래의 <strong>프로필</strong> 탭으로 갑니다.</li>
+<li>오른쪽 위 메뉴(≡)를 눌러 설정을 엽니다.</li>
+<li><strong>회원 탈퇴</strong>를 누릅니다.</li>
+<li>비밀번호를 입력해 확인합니다(Google·카카오로만 가입한 계정은 확인 버튼만 누릅니다).</li>
+</ol>
+<p>확인하는 즉시 계정과 데이터가 삭제되며 되돌릴 수 없습니다.</p>
+
+<h2>방법 2. 앱 없이 이메일로 요청</h2>
+<p>앱을 지웠거나 로그인할 수 없으면 이메일로 삭제를 요청할 수 있습니다.</p>
+<ul>
+<li>받는 주소: <a href="mailto:pgm20001016@gmail.com?subject=%5B%EC%AF%A7%EC%AF%A7%5D%20%EA%B3%84%EC%A0%95%20%EC%82%AD%EC%A0%9C%20%EC%9A%94%EC%B2%AD">pgm20001016@gmail.com</a></li>
+<li>제목: [쯧쯧] 계정 삭제 요청</li>
+<li>내용: 가입할 때 쓴 이메일 주소와 닉네임</li>
+</ul>
+<p>본인 확인을 위해 <strong>가입에 쓴 이메일 주소에서</strong> 보내 주세요. 운영자는 요청을 받은 날부터 10일 안에 삭제하고 결과를 답장으로 알립니다.</p>
+
+<h2>삭제되는 데이터</h2>
+<ul>
+<li>계정 정보: 이메일 주소, 닉네임, 소개, 비밀번호(해시), 프로필 사진 주소, 소셜 로그인 식별자</li>
+<li>계획과 인증: 계획, 시작·완료 인증 사진과 메모, 달성·미달성 기록, 독설 문장</li>
+<li>게시물과 반응: 내가 올린 게시물과 거기 달린 댓글·좋아요·저장, 내가 남긴 댓글·좋아요·저장</li>
+<li>관계와 설정: 팔로우·차단 관계, 알림, 설정값</li>
+<li>기기 정보: 기기 푸시 토큰, 로그인 토큰</li>
+</ul>
+
+<h2>삭제 후에도 남는 데이터와 보관 기간</h2>
+<table>
+<thead><tr><th>데이터</th><th>처리</th><th>보관 기간</th></tr></thead>
+<tbody>
+<tr><td>내가 보낸 채팅 메시지</td><td>다른 참여자의 대화 기록을 위해 "탈퇴한 사용자"로 익명화되어 남습니다. 메시지에서 누구인지 알 수 없습니다.</td><td>대화방이 남아 있는 동안</td></tr>
+<tr><td>신고 접수 기록</td><td>신고 처리 결과를 확인하기 위해 남을 수 있습니다.</td><td>처리에 필요한 기간</td></tr>
+<tr><td>서버 접속 로그</td><td>보안 목적으로 보관합니다.</td><td>최대 3개월</td></tr>
+<tr><td>앱 오류 기록</td><td>Firebase Crashlytics 에 보관됩니다.</td><td>90일 뒤 자동 삭제</td></tr>
+</tbody>
+</table>
+
+<h2>계정은 두고 일부 데이터만 지우기</h2>
+<ul>
+<li>게시물: 내 게시물의 옵션(⋯) → <strong>게시물 삭제</strong></li>
+<li>댓글: 내 댓글의 옵션(⋯) → <strong>댓글 삭제</strong></li>
+<li>계획: 아직 끝나지 않은 계획의 옵션(⋯) → 삭제</li>
+</ul>
+
+<h2>문의</h2>
+<p>이메일: <a href="mailto:pgm20001016@gmail.com">pgm20001016@gmail.com</a></p>
+<p>개인정보 처리 전반은 <a href="privacy-policy.html">개인정보처리방침</a>에서 확인할 수 있습니다.</p>
+</body>
+</html>
